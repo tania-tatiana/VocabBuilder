@@ -1,4 +1,5 @@
-import { createSlice } from '@reduxjs/toolkit';
+import { createAsyncThunk, createSlice } from '@reduxjs/toolkit';
+import { signup, type SignUpType } from '../../services/api';
 
 const initialState = {
   user: null,
@@ -13,5 +14,13 @@ export const authSlice = createSlice({
   initialState,
   reducers: {},
 });
+
+export const register = createAsyncThunk(
+  'auth/register',
+  async (data: SignUpType) => {
+    const response = await signup(data);
+    return response;
+  }
+);
 
 export default authSlice.reducer;
