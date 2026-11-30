@@ -3,6 +3,9 @@ import css from './RegisterForm.module.css';
 import { useFormik } from 'formik';
 import * as Yup from 'yup';
 import clsx from 'clsx';
+import { useDispatch } from 'react-redux';
+import { register } from '../../redux/slices/authSlice';
+import type { AppDispatch } from '../../redux/store';
 
 const validationSchema = Yup.object({
   name: Yup.string()
@@ -17,12 +20,12 @@ const validationSchema = Yup.object({
 export default function RegisterForm() {
   const [showPassword, setShowPassword] = useState(false);
 
+  const dispatch = useDispatch<AppDispatch>();
+
   const formik = useFormik({
     initialValues: { name: '', email: '', password: '' },
     validationSchema,
-    onSubmit: (values) => {
-      console.log(values);
-    },
+    onSubmit: (values) => dispatch(register(values)),
   });
 
   return (
