@@ -14,6 +14,10 @@ const validationSchema = Yup.object({
   email: Yup.string().email('Invalid email').required('Email is required'),
   password: Yup.string()
     .min(6, 'Password must be at least 6 characters')
+    .matches(
+      /^(?=.*[0-9])(?=.*[A-Za-z]).{7}$/,
+      'The password must consist of 6 English letters and 1 number'
+    )
     .required('Password is required'),
 });
 
