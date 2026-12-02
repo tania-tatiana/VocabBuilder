@@ -1,5 +1,6 @@
 import { createAsyncThunk, createSlice } from '@reduxjs/toolkit';
 import { signup, type SignUpType } from '../../services/api';
+import axios from 'axios';
 
 export type AuthState = {
   token: string | null;
@@ -17,13 +18,19 @@ const initialState: AuthState = {
   error: null,
 };
 
-export const register = createAsyncThunk(
-  'auth/register',
-  async (data: SignUpType) => {
-    const response = await signup(data);
-    return response;
+export const register = createAsyncThunk<
+  { name: string; email: string; token: string },
+  SignUpType,
+  { rejectValue: string }
+>('auth/register', async (data: SignUpType, { rejectWithValue }) => {
+  try {
+    return await signup(data);
+  } catch (error) {
+    if (!axios.isAxiosError(error)) {
+      return rejectWithValue(error.response?.data?.message);
+    }
   }
-);
+});
 
 export const authSlice = createSlice({
   name: 'auth',
@@ -43,7 +50,7 @@ export const authSlice = createSlice({
       })
       .addCase(register.rejected, (state, action) => {
         state.isLoading = false;
-        state.error = action.error.message ?? 'Something went wrong';
+        state.error = action.payload ?? 'Something went wrong';
       });
   },
 });
