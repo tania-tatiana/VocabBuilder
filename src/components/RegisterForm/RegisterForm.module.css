@@ -169,6 +169,14 @@
   gap: 16px;
 }
 
+.apiError {
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #d80027;
+  text-align: center;
+}
+
 .register {
   display: flex;
   align-items: center;

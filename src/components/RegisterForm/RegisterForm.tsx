@@ -3,9 +3,9 @@ import css from './RegisterForm.module.css';
 import { useFormik } from 'formik';
 import * as Yup from 'yup';
 import clsx from 'clsx';
-import { useDispatch } from 'react-redux';
+import { useDispatch, useSelector } from 'react-redux';
 import { register } from '../../redux/slices/authSlice';
-import type { AppDispatch } from '../../redux/store';
+import type { AppDispatch, RootState } from '../../redux/store';
 
 const validationSchema = Yup.object({
   name: Yup.string()
@@ -31,6 +31,8 @@ export default function RegisterForm() {
     validationSchema,
     onSubmit: (values) => dispatch(register(values)),
   });
+
+  const error = useSelector((state: RootState) => state.auth.error);
 
   return (
     <form className={css.form} onSubmit={formik.handleSubmit}>
@@ -169,6 +171,7 @@ export default function RegisterForm() {
         </div>
       </div>
       <div className={css.buttons}>
+        {error && <p className={css.apiError}>{error}</p>}
         <button type="submit" className={css.register}>
           Register
         </button>
