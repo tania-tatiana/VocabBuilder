@@ -26,7 +26,7 @@ export const register = createAsyncThunk<
   try {
     return await signup(data);
   } catch (error) {
-    if (!axios.isAxiosError(error)) {
+    if (axios.isAxiosError(error)) {
       return rejectWithValue(error.response?.data?.message);
     }
   }
