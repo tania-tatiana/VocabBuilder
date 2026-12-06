@@ -1,5 +1,10 @@
 import { createAsyncThunk, createSlice } from '@reduxjs/toolkit';
-import { signup, type SignUpType } from '../../services/api';
+import {
+  signin,
+  signup,
+  type SignInType,
+  type SignUpType,
+} from '../../services/api';
 import axios from 'axios';
 
 export type AuthState = {
@@ -28,6 +33,24 @@ export const register = createAsyncThunk<
   } catch (error) {
     if (axios.isAxiosError(error)) {
       return rejectWithValue(error.response?.data?.message);
+    } else {
+      return rejectWithValue('Something went wrong');
+    }
+  }
+});
+
+export const login = createAsyncThunk<
+  { name: string; email: string; token: string },
+  SignInType,
+  { rejectValue: string }
+>('auth/login', async (data: SignInType, { rejectWithValue }) => {
+  try {
+    return await signin(data);
+  } catch (error) {
+    if (axios.isAxiosError(error)) {
+      return rejectWithValue(error.response?.data?.message);
+    } else {
+      return rejectWithValue('Something went wrong');
     }
   }
 });
@@ -49,6 +72,20 @@ export const authSlice = createSlice({
         state.isLoggedIn = true;
       })
       .addCase(register.rejected, (state, action) => {
+        state.isLoading = false;
+        state.error = action.payload ?? 'Something went wrong';
+      })
+      .addCase(login.pending, (state) => {
+        state.isLoading = true;
+        state.error = null;
+      })
+      .addCase(login.fulfilled, (state, action) => {
+        state.isLoading = false;
+        state.user = { name: action.payload.name, email: action.payload.email };
+        state.token = action.payload.token;
+        state.isLoggedIn = true;
+      })
+      .addCase(login.rejected, (state, action) => {
         state.isLoading = false;
         state.error = action.payload ?? 'Something went wrong';
       });
