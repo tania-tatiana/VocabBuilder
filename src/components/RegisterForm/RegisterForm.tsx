@@ -6,6 +6,7 @@ import clsx from 'clsx';
 import { useDispatch, useSelector } from 'react-redux';
 import { register } from '../../redux/slices/authSlice';
 import type { AppDispatch, RootState } from '../../redux/store';
+import { Link } from 'react-router-dom';
 
 const validationSchema = Yup.object({
   name: Yup.string()
@@ -175,9 +176,9 @@ export default function RegisterForm() {
         <button type="submit" className={css.register}>
           Register
         </button>
-        <button type="button" className={css.login}>
+        <Link to="/login" className={css.login}>
           Login
-        </button>
+        </Link>
       </div>
     </form>
   );
