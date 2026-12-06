@@ -10,8 +10,19 @@ export type SignUpType = {
   password: string;
 };
 
+export type SignInType = {
+  email: string;
+  password: string;
+};
+
 export async function signup(data: SignUpType) {
   const response = await api.post('/users/signup', data);
+
+  return response.data;
+}
+
+export async function signin(data: SignInType) {
+  const response = await api.post('/users/signin', data);
 
   return response.data;
 }
