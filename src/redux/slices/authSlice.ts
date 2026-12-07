@@ -58,7 +58,11 @@ export const login = createAsyncThunk<
 export const authSlice = createSlice({
   name: 'auth',
   initialState,
-  reducers: {},
+  reducers: {
+    clearError: (state) => {
+      state.error = null;
+    },
+  },
   extraReducers: (builder) => {
     builder
       .addCase(register.pending, (state) => {
@@ -91,5 +95,7 @@ export const authSlice = createSlice({
       });
   },
 });
+
+export const { clearError } = authSlice.actions;
 
 export default authSlice.reducer;

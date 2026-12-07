@@ -1,10 +1,10 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import css from './LoginForm.module.css';
 import { useFormik } from 'formik';
 import * as Yup from 'yup';
 import clsx from 'clsx';
 import { useDispatch, useSelector } from 'react-redux';
-import { login } from '../../redux/slices/authSlice';
+import { clearError, login } from '../../redux/slices/authSlice';
 import type { AppDispatch, RootState } from '../../redux/store';
 import { Link } from 'react-router-dom';
 
@@ -31,6 +31,10 @@ export default function LoginForm() {
   });
 
   const error = useSelector((state: RootState) => state.auth.error);
+
+  useEffect(() => {
+    dispatch(clearError());
+  }, [dispatch]);
 
   return (
     <form className={css.form} onSubmit={formik.handleSubmit}>
