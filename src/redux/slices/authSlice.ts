@@ -15,10 +15,12 @@ export type AuthState = {
   isLoggedIn: boolean;
 };
 
+const savedToken = localStorage.getItem('token');
+
 const initialState: AuthState = {
   user: null,
-  token: null,
-  isLoggedIn: false,
+  token: savedToken,
+  isLoggedIn: savedToken !== null,
   isLoading: false,
   error: null,
 };
@@ -73,6 +75,7 @@ export const authSlice = createSlice({
         state.isLoading = false;
         state.user = { name: action.payload.name, email: action.payload.email };
         state.token = action.payload.token;
+        localStorage.setItem('token', state.token);
         state.isLoggedIn = true;
       })
       .addCase(register.rejected, (state, action) => {
@@ -87,6 +90,7 @@ export const authSlice = createSlice({
         state.isLoading = false;
         state.user = { name: action.payload.name, email: action.payload.email };
         state.token = action.payload.token;
+        localStorage.setItem('token', state.token);
         state.isLoggedIn = true;
       })
       .addCase(login.rejected, (state, action) => {
