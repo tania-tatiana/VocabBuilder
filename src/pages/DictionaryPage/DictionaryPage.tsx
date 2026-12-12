@@ -1,3 +1,10 @@
+import Header from '../../components/Header/Header';
+
 export default function DictionaryPage() {
-  return <h1>Dictionary</h1>;
+  return (
+    <>
+      <Header />
+      <h1>Dictionary</h1>
+    </>
+  );
 }
