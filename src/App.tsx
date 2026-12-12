@@ -4,7 +4,7 @@ import RegisterPage from './pages/Auth/RegisterPage/RegisterPage';
 import LoginPage from './pages/Auth/LoginPage/LoginPage';
 import PrivateRoute from './components/PrivateRoute/PrivateRoute';
 import PublicRoute from './components/PublicRoute/PublicRoute';
-import DictionaryPage from './components/DictionaryPage/DictionaryPage';
+import DictionaryPage from './pages/DictionaryPage/DictionaryPage';
 
 function App() {
   return (
