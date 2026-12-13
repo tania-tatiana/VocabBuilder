@@ -6,11 +6,48 @@
   align-items: center;
 }
 
+@media (min-width: 768px) {
+  .headerWrapper {
+    padding: 20px 32px;
+  }
+}
+
 .rightSide {
   display: flex;
   flex-direction: row;
   gap: 8px;
   align-items: center;
+}
+
+@media (min-width: 768px) {
+  .rightSide {
+    gap: 28px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .rightSide {
+    gap: 16px;
+  }
+}
+
+.profile {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+@media (min-width: 768px) {
+  .profile {
+    gap: 16px;
+  }
+}
+
+@media (min-width: 1440px) {
+  .profile {
+    gap: 10px;
+  }
 }
 
 .userName {
