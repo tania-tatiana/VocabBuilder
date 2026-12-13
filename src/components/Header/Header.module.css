@@ -1,0 +1,37 @@
+.headerWrapper {
+  padding: 16px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.rightSide {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  align-items: center;
+}
+
+.userName {
+  font-weight: 500;
+  font-size: 16px;
+
+  /* line-height: 24px; */
+  line-height: 1.5;
+  color: var(--black);
+}
+
+.userAvatar {
+  border-radius: 50%;
+}
+
+.burgerButton {
+  width: 32px;
+  height: 22px;
+  padding: 0;
+  outline: none;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
