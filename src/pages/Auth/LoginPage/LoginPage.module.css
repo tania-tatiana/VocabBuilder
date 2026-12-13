@@ -18,6 +18,16 @@
   }
 }
 
+.logoWrap {
+  margin: 16px;
+}
+
+@media (min-width: 768px) {
+  .logoWrap {
+    margin: 0;
+  }
+}
+
 .authText {
   display: flex;
   font-weight: 400;

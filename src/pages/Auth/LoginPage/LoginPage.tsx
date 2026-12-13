@@ -6,7 +6,10 @@ import css from './LoginPage.module.css';
 export default function LoginPage() {
   return (
     <div className={css.page}>
-      <Logo />
+      <div className={css.logoWrap}>
+        <Logo />
+      </div>
+
       <div className={css.mainContent}>
         <div className={css.form}>
           <LoginForm />
