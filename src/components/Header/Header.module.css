@@ -12,6 +12,41 @@
   }
 }
 
+.navHeader {
+  display: none;
+}
+
+@media (min-width: 1440px) {
+  .navHeader {
+    display: flex;
+    gap: 28px;
+    align-items: center;
+  }
+}
+
+.navLink {
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--black);
+  text-decoration: none;
+}
+
+.navLinkActive {
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--white);
+  text-decoration: none;
+
+  border-radius: 15px;
+  padding: 12px 20px;
+  width: 100%;
+  max-width: 110px;
+  height: 100%;
+  max-height: 43px;
+
+  background-color: var(--green);
+}
+
 .rightSide {
   display: flex;
   flex-direction: row;
@@ -70,5 +105,37 @@
   outline: none;
   background: transparent;
   border: none;
+  cursor: pointer;
+}
+
+@media (min-width: 1440px) {
+  .burgerButton {
+    display: none;
+  }
+}
+
+.logout {
+  display: none;
+}
+
+@media (min-width: 1440px) {
+  .logout {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+  }
+}
+
+.textLogout {
+  font-weight: 500;
+  font-size: 16px;
+
+  /* line-height: 24px; */
+  line-height: 1.5;
+  color: var(--black);
+
+  border: none;
+  outline: none;
+  background-color: transparent;
   cursor: pointer;
 }
