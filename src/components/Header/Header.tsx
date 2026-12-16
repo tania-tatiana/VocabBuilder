@@ -5,9 +5,12 @@ import { useDispatch } from 'react-redux';
 import { logout } from '../../redux/slices/authSlice';
 import type { AppDispatch } from '../../redux/store';
 import clsx from 'clsx';
+import { useState } from 'react';
+import MobileMenu from '../MobileMenu/MobileMenu';
 
 export default function Header() {
   const dispatch = useDispatch<AppDispatch>();
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
   return (
     <header className={css.headerWrapper}>
       <Logo />
@@ -48,7 +51,11 @@ export default function Header() {
             height={36}
           />
         </div>
-        <button type="button" className={css.burgerButton}>
+        <button
+          type="button"
+          className={css.burgerButton}
+          onClick={() => setIsMenuOpen(true)}
+        >
           <img src="/burger.png" alt="Burger Menu" width={32} height={22} />
         </button>
         <div className={css.logout}>
@@ -66,6 +73,7 @@ export default function Header() {
           />
         </div>
       </div>
+      {isMenuOpen && <MobileMenu onClose={() => setIsMenuOpen(false)} />}
     </header>
   );
 }
