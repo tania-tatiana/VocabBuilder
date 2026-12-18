@@ -67,7 +67,7 @@ export default function MobileMenu({ onClose }: { onClose: () => void }) {
         </div>
       </div>
       <img
-        src="/authBanner.png"
+        src="/illustration.png"
         alt="People reading books"
         className={css.illustration}
       />
