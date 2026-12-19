@@ -6,7 +6,7 @@ import { logout } from '../../redux/slices/authSlice';
 import type { AppDispatch } from '../../redux/store';
 import clsx from 'clsx';
 import { useState } from 'react';
-import MobileMenu from '../MobileMenu/MobileMenu';
+import MobileMenu from '../BurgerMenu/MobileMenu';
 
 export default function Header() {
   const dispatch = useDispatch<AppDispatch>();

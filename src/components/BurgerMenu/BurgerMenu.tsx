@@ -2,7 +2,7 @@ import clsx from 'clsx';
 import { useDispatch } from 'react-redux';
 import { NavLink } from 'react-router-dom';
 import { logout } from '../../redux/slices/authSlice';
-import css from './MobileMenu.module.css';
+import css from './BurgerMenu.module.css';
 
 export default function MobileMenu({ onClose }: { onClose: () => void }) {
   const dispatch = useDispatch();
