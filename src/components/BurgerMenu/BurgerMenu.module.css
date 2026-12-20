@@ -21,11 +21,25 @@
   padding-bottom: 0;
 }
 
+@media (min-width: 768px) {
+  .modal {
+    max-width: 300px;
+    padding: 20px 32px;
+    padding-bottom: 0;
+  }
+}
+
 .profile {
   display: flex;
   flex-direction: row;
   align-items: start;
   gap: 8px;
+}
+
+@media (min-width: 768px) {
+  .profile {
+    align-items: center;
+  }
 }
 
 .userName {
@@ -37,15 +51,28 @@
   color: var(--white);
 }
 
+@media (min-width: 768px) {
+  .userName {
+    font-size: 20px;
+  }
+}
+
 .userAvatar {
   border-radius: 50%;
+}
+
+@media (min-width: 768px) {
+  .userAvatar {
+    border-radius: 30px;
+    width: 48px;
+    height: 48px;
+  }
 }
 
 .cross {
   position: absolute;
   top: 16px;
   right: 16px;
-  height: 100%;
   z-index: 1001;
   color: var(--white);
 
@@ -59,6 +86,15 @@
   cursor: pointer;
 }
 
+@media (min-width: 768px) {
+  .cross {
+    width: 40px;
+    height: 40px;
+    top: 20px;
+    right: 32px;
+  }
+}
+
 .navAndLogout {
   display: flex;
   align-items: flex-start;
@@ -68,7 +104,13 @@
   margin-top: 166px;
 }
 
-.modalHeader {
+@media (min-width: 768px) {
+  .navAndLogout {
+    margin-top: 170px;
+  }
+}
+
+.modalNav {
   display: flex;
   align-items: flex-start;
   justify-content: center;
@@ -122,9 +164,17 @@
   margin-top: auto;
   margin-left: -16px;
 
+  /* height: auto; */
   width: calc(100% + 32px);
-  height: auto;
-
+  object-fit: cover;
+  height: 318px;
   display: block;
   flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .illustration {
+    height: 435px;
+    margin-left: -32px;
+  }
 }

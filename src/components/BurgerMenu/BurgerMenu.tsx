@@ -3,9 +3,10 @@ import { useDispatch } from 'react-redux';
 import { NavLink } from 'react-router-dom';
 import { logout } from '../../redux/slices/authSlice';
 import css from './BurgerMenu.module.css';
+import type { AppDispatch } from '../../redux/store';
 
-export default function MobileMenu({ onClose }: { onClose: () => void }) {
-  const dispatch = useDispatch();
+export default function BurgerMenu({ onClose }: { onClose: () => void }) {
+  const dispatch = useDispatch<AppDispatch>();
   return (
     <div className={css.modal}>
       <div className={css.profile}>
@@ -22,7 +23,7 @@ export default function MobileMenu({ onClose }: { onClose: () => void }) {
         ✖
       </button>
       <div className={css.navAndLogout}>
-        <nav className={css.modalHeader}>
+        <nav className={css.modalNav}>
           <NavLink
             onClick={onClose}
             to="/dictionary"
@@ -54,7 +55,10 @@ export default function MobileMenu({ onClose }: { onClose: () => void }) {
         <div className={css.logout}>
           <button
             type="button"
-            onClick={() => dispatch(logout())}
+            onClick={() => {
+              dispatch(logout());
+              onClose();
+            }}
             className={css.textLogout}
           >
             Log out
@@ -66,11 +70,10 @@ export default function MobileMenu({ onClose }: { onClose: () => void }) {
           />
         </div>
       </div>
-      <img
-        src="/illustration.png"
-        alt="People reading books"
-        className={css.illustration}
-      />
+      <picture className={css.illustration}>
+        <source media="(min-width: 768px)" srcSet="/illustrationTablet.png" />
+        <img src="/illustration.png" alt="People reading books" />
+      </picture>
     </div>
   );
 }
