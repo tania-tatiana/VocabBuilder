@@ -6,10 +6,25 @@
   gap: 40px;
 }
 
+@media (min-width: 768px) {
+  .dashboard {
+    padding-top: 80px;
+    padding: 32px;
+    gap: 28px;
+  }
+}
+
 .statisticsAndButtons {
   display: flex;
   flex-direction: column;
   gap: 8px;
+}
+
+@media (min-width: 768px) {
+  .statisticsAndButtons {
+    flex-direction: row;
+    gap: 16px;
+  }
 }
 
 .actions {
