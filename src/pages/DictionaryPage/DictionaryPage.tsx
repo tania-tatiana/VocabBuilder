@@ -1,3 +1,4 @@
+import Dashboard from '../../components/Dashboard/Dashboard';
 import Header from '../../components/Header/Header';
 
 export default function DictionaryPage() {
@@ -5,6 +6,7 @@ export default function DictionaryPage() {
     <>
       <Header />
       <h1>Dictionary</h1>
+      <Dashboard showAddWord />
     </>
   );
 }
