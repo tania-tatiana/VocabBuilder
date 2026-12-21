@@ -12,10 +12,12 @@ export default function Dashboard({ showAddWord = false }: DashboardProps) {
   return (
     <div className={css.dashboard}>
       <Filters />
-      <Statistics />
-      <div className={css.actions}>
-        {showAddWord && <AddWordBtn />}
-        <LinkTrainOneself />
+      <div className={css.statisticsAndButtons}>
+        <Statistics />
+        <div className={css.actions}>
+          {showAddWord && <AddWordBtn />}
+          <LinkTrainOneself />
+        </div>
       </div>
     </div>
   );

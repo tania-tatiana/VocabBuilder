@@ -5,7 +5,6 @@ export default function DictionaryPage() {
   return (
     <>
       <Header />
-      <h1>Dictionary</h1>
       <Dashboard showAddWord />
     </>
   );
