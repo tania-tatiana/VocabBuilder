@@ -14,6 +14,14 @@
   }
 }
 
+@media (min-width: 1440px) {
+  .dashboard {
+    flex-direction: row;
+    padding: 100px;
+    justify-content: space-between;
+  }
+}
+
 .statisticsAndButtons {
   display: flex;
   flex-direction: column;
