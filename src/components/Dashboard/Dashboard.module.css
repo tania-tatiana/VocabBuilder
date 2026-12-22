@@ -8,8 +8,8 @@
 
 @media (min-width: 768px) {
   .dashboard {
-    padding-top: 80px;
     padding: 32px;
+    padding-top: 80px;
     gap: 28px;
   }
 }
