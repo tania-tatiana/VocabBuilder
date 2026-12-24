@@ -1,8 +1,84 @@
 .filters {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.searchWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 343px;
 }
 
 .search {
+  box-sizing: border-box;
+  border: 1px solid rgba(18, 20, 23, 0.1);
+  border-radius: 15px;
+  padding: 12px 24px;
+  width: 100%;
+  max-width: 343px;
+  height: 48px;
+
+  outline: none;
+}
+
+.search::placeholder {
+  font-family: var(--font-family);
+
+  font-weight: 500;
+  font-size: 16px;
+
+  /* line-height: 24px; */
+  line-height: 1.5;
+  color: var(--black);
+}
+
+.searchIcon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 24px;
+
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
+}
+
+.categoryWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 343px;
 }
 
 .category {
+  box-sizing: border-box;
+  border: 1px solid rgba(18, 20, 23, 0.1);
+  border-radius: 15px;
+  padding: 12px 24px;
+  width: 100%;
+  max-width: 343px;
+  height: 48px;
+
+  font-weight: 500;
+  font-size: 16px;
+
+  /* line-height: 24px; */
+  line-height: 1.5;
+  color: var(--black);
+
+  appearance: none;
+
+  outline: none;
+  cursor: pointer;
+}
+
+.toggleIcon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 24px;
+  width: 20px;
+  height: 20px;
+  pointer-events: none;
 }
