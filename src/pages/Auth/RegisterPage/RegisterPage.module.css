@@ -8,6 +8,15 @@
   .page {
     gap: 140px;
     padding: 24px 32px;
+    background-color: #ffffff;
+    background-image: radial-gradient(
+      circle at 95% 90%,
+      rgba(133, 170, 159, 0.4) 0%,
+      rgba(133, 170, 159, 0.15) 30%,
+      transparent 60%
+    );
+    background-repeat: no-repeat;
+    background-attachment: fixed;
   }
 }
 
