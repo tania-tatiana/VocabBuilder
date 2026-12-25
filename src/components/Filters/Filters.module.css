@@ -5,10 +5,22 @@
   width: 100%;
 }
 
+@media (min-width: 768px) {
+  .filters {
+    flex-direction: row;
+  }
+}
+
 .searchWrapper {
   position: relative;
   width: 100%;
   max-width: 343px;
+}
+
+@media (min-width: 768px) {
+  .searchWrapper {
+    max-width: 274px;
+  }
 }
 
 .search {
@@ -50,6 +62,12 @@
   position: relative;
   width: 100%;
   max-width: 343px;
+}
+
+@media (min-width: 768px) {
+  .categoryWrapper {
+    max-width: 164px;
+  }
 }
 
 .category {
