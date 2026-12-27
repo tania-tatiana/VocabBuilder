@@ -11,10 +11,27 @@
   color: var(--black);
 }
 
+@media (min-width: 768px) {
+  .label {
+    font-size: 16px;
+
+    /* line-height: 24px; */
+    line-height: 1.5;
+    color: rgba(18, 20, 23, 0.5);
+  }
+}
+
 .count {
   font-family: var(--font-family);
 
   font-weight: 500;
   font-size: 20px;
   color: var(--black);
+}
+
+@media (min-width: 768px) {
+  .count {
+    /* line-height: 30px; */
+    line-height: 1.5;
+  }
 }
