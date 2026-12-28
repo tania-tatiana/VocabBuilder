@@ -5,13 +5,17 @@ export default function Filters() {
     <div className={css.filters}>
       <div className={css.searchWrapper}>
         <input type="text" placeholder="Find the word" className={css.search} />
-        <img src="/search.svg" alt="Search" className={css.searchIcon} />
+        <svg className={css.searchIcon}>
+          <use href="/sprite.svg#icon-search" />
+        </svg>
       </div>
       <div className={css.categoryWrapper}>
         <select name="category" id="category" className={css.category}>
           <option value="">All categories</option>
         </select>
-        <img src="/toggleSelect.svg" alt="" className={css.toggleIcon} />
+        <svg className={css.toggleIcon}>
+          <use href="/sprite.svg#icon-toggleSelect" />
+        </svg>
       </div>
     </div>
   );

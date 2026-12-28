@@ -143,9 +143,7 @@
   display: flex;
   gap: 6px;
   align-items: center;
-}
 
-.textLogout {
   font-weight: 500;
   font-size: 14px;
   color: var(--white);
@@ -154,6 +152,9 @@
   outline: none;
   background-color: transparent;
   cursor: pointer;
+
+  fill: none;
+  flex-shrink: 0;
 }
 
 .arrowLogout {

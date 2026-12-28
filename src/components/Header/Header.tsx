@@ -58,20 +58,17 @@ export default function Header() {
         >
           <img src="/burger.png" alt="Burger Menu" width={32} height={22} />
         </button>
-        <div className={css.logout}>
-          <button
-            type="button"
-            onClick={() => dispatch(logout())}
-            className={css.textLogout}
-          >
-            Log out
-          </button>{' '}
-          <img
-            src="/arrow-right.svg"
-            alt="Arrow right"
-            className={css.arrowLogout}
-          />
-        </div>
+
+        <button
+          type="button"
+          onClick={() => dispatch(logout())}
+          className={css.logout}
+        >
+          Log out
+          <svg className={css.arrowLogout} width={16} height={16}>
+            <use href="/sprite.svg#icon-arrow-right" />
+          </svg>
+        </button>
       </div>
       {isMenuOpen && <MobileMenu onClose={() => setIsMenuOpen(false)} />}
     </header>

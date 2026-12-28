@@ -31,7 +31,7 @@
             </clipPath>
         </defs>
     </symbol>
-    <symbol  id="icon-success-field" width="16" height="16" viewBox="0 0 16 16">
+    <symbol id="icon-success-field" width="16" height="16" viewBox="0 0 16 16">
         <g clip-path="url(#clip0_11629_276)">
             <path d="M7.99992 14.6667C4.31792 14.6667 1.33325 11.682 1.33325 8C1.33325 4.318 4.31792 1.33333 7.99992 1.33333C11.6819 1.33333 14.6666 4.318 14.6666 8C14.6666 11.682 11.6819 14.6667 7.99992 14.6667ZM7.22925 10.99L11.9426 6.276L10.9999 5.33333L7.22925 9.10467L5.34325 7.21867L4.40058 8.16133L7.22925 10.99Z" fill="#3CBF61" />
         </g>
@@ -40,6 +40,21 @@
                 <rect width="16" height="16" fill="white" />
             </clipPath>
         </defs>
+    </symbol>
+    <symbol id="icon-arrow-right" width="16" height="16" viewBox="0 0 16 16">
+        <path d="M0.933594 8H13.7336" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#FCFCFC" />
+        <path d="M9.59961 3.33337L14.2663 8.00004L9.59961 12.6667" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#FCFCFC" />
+    </symbol>
+    <symbol id="icon-search" width="20" height="20" viewBox="0 0 20 20">
+        <path d="M15.8333 9.16667C15.8333 12.8486 12.8486 15.8333 9.16667 15.8333C5.48477 15.8333 2.5 12.8486 2.5 9.16667C2.5 5.48477 5.48477 2.5 9.16667 2.5C12.8486 2.5 15.8333 5.48477 15.8333 9.16667Z" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#121417" />
+        <path d="M17.5 17.5L13.875 13.875" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#121417" />
+    </symbol>
+    <symbol id="icon-toggleSelect" width="20" height="20" viewBox="0 0 20 20">
+        <path d="M10 13.752L3.75 7.50195L4.625 6.62695L10 12.002L15.375 6.62695L16.25 7.50195L10 13.752Z" fill="#121417" />
+        <mask id="stroke0_68_16929" fill="white">
+            <path d="M10 13.752L3.75 7.50195L4.625 6.62695L10 12.002L15.375 6.62695L16.25 7.50195L10 13.752Z" />
+        </mask>
+        <path d="M10 13.752L3.75 7.50195L4.625 6.62695L10 12.002L15.375 6.62695L16.25 7.50195L10 13.752Z" stroke-width="3" stroke="#121417" mask="url(#stroke0_68_16929)" />
     </symbol>
     <symbol id="add-button" width="20" height="20" viewBox="0 0 20 20">
         <path d="M10 4.16669V15.8334" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#85AA9F" />

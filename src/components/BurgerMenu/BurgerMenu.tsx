@@ -52,23 +52,20 @@ export default function BurgerMenu({ onClose }: { onClose: () => void }) {
             Training
           </NavLink>
         </nav>
-        <div className={css.logout}>
-          <button
-            type="button"
-            onClick={() => {
-              dispatch(logout());
-              onClose();
-            }}
-            className={css.textLogout}
-          >
-            Log out
-          </button>{' '}
-          <img
-            src="/arrow-right.svg"
-            alt="Arrow right"
-            className={css.arrowLogout}
-          />
-        </div>
+
+        <button
+          type="button"
+          onClick={() => {
+            dispatch(logout());
+            onClose();
+          }}
+          className={css.logout}
+        >
+          Log out
+          <svg className={css.arrowLogout} width="16" height="16">
+            <use href="/sprite.svg#icon-arrow-right" />
+          </svg>
+        </button>
       </div>
       <picture className={css.illustration}>
         <source media="(min-width: 768px)" srcSet="/illustrationTablet.png" />

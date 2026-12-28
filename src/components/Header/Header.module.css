@@ -123,19 +123,22 @@
     display: flex;
     gap: 6px;
     align-items: center;
+
+    font-weight: 500;
+    font-size: 16px;
+
+    /* line-height: 24px; */
+    line-height: 1.5;
+    color: var(--black);
+
+    border: none;
+    outline: none;
+    background-color: transparent;
+    cursor: pointer;
   }
 }
 
-.textLogout {
-  font-weight: 500;
-  font-size: 16px;
-
-  /* line-height: 24px; */
-  line-height: 1.5;
-  color: var(--black);
-
-  border: none;
-  outline: none;
-  background-color: transparent;
-  cursor: pointer;
+.arrowLogout {
+  fill: none;
+  filter: brightness(0);
 }
