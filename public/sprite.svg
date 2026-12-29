@@ -60,4 +60,7 @@
         <path d="M10 4.16669V15.8334" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#85AA9F" />
         <path d="M4.16797 10H15.8346" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#85AA9F" />
     </symbol>
+    <symbol id="train-link" width="20" height="20" viewBox="0 0 20 20">
+        <path d="M3.33203 10H16.6654M13.332 13.3334L16.6654 10L13.332 6.66669" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke="#85AA9F" />
+    </symbol>
 </svg>
