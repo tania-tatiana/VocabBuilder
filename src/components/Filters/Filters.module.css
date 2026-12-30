@@ -11,6 +11,13 @@
   }
 }
 
+@media (min-width: 1440px) {
+  .filters {
+    width: auto;
+    flex-shrink: 0;
+  }
+}
+
 .searchWrapper {
   position: relative;
   width: 100%;
