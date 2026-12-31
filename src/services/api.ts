@@ -25,6 +25,8 @@ export type SignInType = {
   password: string;
 };
 
+export type StatisticsResponse = { totalCount: number };
+
 export async function signup(data: SignUpType) {
   const response = await api.post('/users/signup', data);
 
@@ -34,5 +36,10 @@ export async function signup(data: SignUpType) {
 export async function signin(data: SignInType) {
   const response = await api.post('/users/signin', data);
 
+  return response.data;
+}
+
+export async function getStatistics(): Promise<StatisticsResponse> {
+  const response = await api.get('/words/statistics');
   return response.data;
 }
