@@ -17,7 +17,12 @@ export const wordsSlice = createSlice({
   name: 'words',
   initialState,
   reducers: {},
-  extraReducers: (builder) => {},
+  extraReducers: (builder) => {
+    builder
+      .addCase(fetchStatistics.pending, (state) => {})
+      .addCase(fetchStatistics.fulfilled, (state, action) => {})
+      .addCase(fetchStatistics.rejected, (state, action) => {});
+  },
 });
 
 export const fetchStatistics = createAsyncThunk<
@@ -28,3 +33,5 @@ export const fetchStatistics = createAsyncThunk<
   try {
   } catch (error) {}
 });
+
+export default wordsSlice.reducer;
